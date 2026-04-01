@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Page</title>
+</head>
+<body>
+    <h2 align="center" style="color:red;">Registration Page</h2>
+    <form>
+        <table border="1" align="center" cellpadding="5" cellspacing="0">
+            <tr>
+                <td>Name:</td>
+                <td><input type="text" name="name" value="Nimal"></td>
+            </tr>
+            <tr>
+                <td>Password:</td>
+                <td><input type="password" name="password" value="*****"></td>
+            </tr>
+            <tr>
+                <td>Country:</td>
+                <td>
+                    <select name="country">
+                        <option>Nepal</option>
+                        <option>India</option>
+                        <option>Sri Lanka</option>
+                        <option>Bhutan</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>Fruits:</td>
+                <td>
+                    <select name="fruits" size="3">
+                        <option>Mango</option>
+                        <option>Banana</option>
+                        <option>Apple</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>Gender:</td>
+                <td>
+                    <input type="radio" name="gender" value="female"> Female
+                    <input type="radio" name="gender" value="male"> Male
+                </td>
+            </tr>
+            <tr>
+                <td>Hobbies:</td>
+                <td>
+                    <input type="checkbox" name="hobby" value="Cricket"> Cricket
+                    <input type="checkbox" name="hobby" value="Swimming"> Swimming
+                    <input type="checkbox" name="hobby" value="Rugby"> Rugby
+                    <input type="checkbox" name="hobby" value="Football"> Football
+                </td>
+            </tr>
+            <tr>
+                <td>Photo:</td>
+                <td><input type="file" name="photo"></td>
+            </tr>
+            <tr>
+                <td>Comments:</td>
+                <td>
+                    <textarea rows="4" cols="30">write your comment here.</textarea>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2" align="center">
+                    <input type="reset" value="Cancel">
+                    <input type="submit" value="Send">
+                </td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>

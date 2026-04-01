@@ -1,0 +1,30 @@
+// Variables
+$primary-color: #007bff;
+$bg-light: #f8f9fa;
+
+// Global Styles
+body {
+  background-color: $bg-light;
+  color: #333;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+// Navbar
+.navbar {
+  font-weight: 500;
+}
+
+// Footer
+footer {
+  background-color: $primary-color;
+  color: white;
+  p {
+    margin: 0;
+  }
+}
+
+// Card hover effect
+.card:hover {
+  transform: scale(1.03);
+  transition: 0.3s ease;
+}

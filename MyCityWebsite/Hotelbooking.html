@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Hotel Booking Form</title>
+</head>
+<body  style="background-image: url('hero-why-gampaha.jpg'); background-size: cover; background-repeat: no-repeat;">
+   <div style="background-color: rgba(0, 0, 0, 0.6); padding: 15px 0; text-align: center; position: fixed; top: 0; width: 100%; z-index: 100;">
+        <a href="Home.html" style="color: white; margin: 0 30px; text-decoration: none; font-size: 20px;">HOME</a>
+        <a href="Hotelbooking.html" style="color: white; margin: 0 30px; text-decoration: none; font-size: 20px;">HOTEL BOOKING</a>
+        <a href="Gallery.html" style="color: white; margin: 0 30px; text-decoration: none; font-size: 20px;">GALLERY</a>
+    </div>
+
+
+  <h2 style="text-align: center; margin-top: 100px;">Hotel Booking Form</h2>
+
+
+  <form style="max-width: 600px; margin: auto; background-color: white; padding: 30px; border-radius: 10px;">
+    <label>First Name:</label><br>
+    <input type="text" name="firstName" required style="width: 100%; padding: 10px;"><br><br>
+
+    <label>Last Name:</label><br>
+    <input type="text" name="lastName" required style="width: 100%; padding: 10px;"><br><br>
+
+    <label>Date of Arrival:</label><br>
+    <input type="date" name="arrivalDate" required style="width: 100%; padding: 10px;"><br><br>
+
+    <label>Date of Departure:</label><br>
+    <input type="date" name="departureDate" required style="width: 100%; padding: 10px;"><br><br>
+
+    <label>Number of Guests:</label><br>
+    <input type="number" name="guests" min="1" required style="width: 100%; padding: 10px;"><br><br>
+
+    <label>Email ID:</label><br>
+    <input type="email" name="email" required style="width: 100%; padding: 10px;"><br><br>
+
+    <label>Mobile Number:</label><br>
+    <input type="tel" name="mobile" required style="width: 100%; padding: 10px;"><br><br>
+
+    <div style="text-align: center;">
+      <input type="submit" value="Submit" style="padding: 10px 20px; margin-right: 10px;">
+      <input type="reset" value="Reset" style="padding: 10px 20px;">
+    </div>
+  </form>
+
+</body>
+</html>
